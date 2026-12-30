@@ -219,6 +219,14 @@ footer.site ul{list-style:none;padding:0;margin:0}
 footer.site li{margin:.3rem 0}
 footer.site a{color:#F6F7F2;text-decoration:none}
 footer.site a:hover{text-decoration:underline}
+footer.site .kws-credit{color:inherit}
+footer.site .kws-credit:hover{text-decoration:none}
+.kws-credit .kws-name{font-weight:800;white-space:nowrap;margin-left:.15em;color:#ffbd23}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .kws-credit .kws-name{background:linear-gradient(90deg,#057ee6,#4fb0ff 25%,#ffbd23 50%,#4fb0ff 75%,#057ee6);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:kws-glide 4s linear infinite}
+}
+@keyframes kws-glide{to{background-position:200% 0}}
+@media (prefers-reduced-motion:reduce){.kws-credit .kws-name{animation:none}}
 .foot-legal{max-width:var(--wide);margin:0 auto;padding:1.2rem 24px 2.2rem;border-top:1px solid #2E332B;font-size:.85rem}
 
 @media print{header.site,footer.site,.selvedge,.chapter-nav,.navtoggle,.placeholder,.weave{display:none}body{background:#fff;color:#000}}

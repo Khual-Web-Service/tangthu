@@ -479,7 +479,7 @@ def page(fname, title, body, wide=False, home=False, search=False):
 <div><div class="foot-h">Chapters</div><ul>{FOOT_CH}</ul></div>
 <div><div class="foot-h">About</div><ul><li><a href="/timeline">Timeline</a></li><li><a href="/glossary">Glossary</a></li><li><a href="/sources">Sources &amp; standards</a></li><li><a href="/contribute">Contribute &amp; licence</a></li><li><a href="/contribute#privacy">Privacy</a></li><li><a href="/sitemap">Site map</a></li><li><a href="https://github.com/Khual-Web-Service/tangthu">GitHub</a></li><li><a href="mailto:tangthu@khual.net">tangthu@khual.net</a></li></ul></div>
 </div><p class="foot-legal">
-© 2026 <a href="https://khual.net" rel="author">Khual Web Service LLC</a>. Built and maintained by <a href="https://khual.net">Khual Web Service</a>, Tulsa, Oklahoma. Text <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>, code MIT. Non-partisan and educational.</p></footer>
+© 2026 <a href="https://khual.net" rel="author">Khual Web Service LLC</a>. <a class="kws-credit" href="https://khual.net" target="_blank" rel="noopener">Website by <b class="kws-name">Khual Web Service</b></a>, Tulsa, Oklahoma. Text <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>, code MIT. Non-partisan and educational.</p></footer>
 <script src="/assets/sources.js?v={V('/sources.json')}"></script><script src="/assets/data.js?v={V('/assets/data.js')}"></script><script defer src="/assets/site.js?v={V('/assets/site.js')}"></script><script defer src="/assets/overlay.js?v={V('/assets/overlay.js')}"></script>{f'<script defer src="/assets/search.js?v={V("/assets/search.js")}"></script>' if search else ''}
 </body></html>'''
 
